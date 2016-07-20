@@ -13,9 +13,9 @@ $ gem install cocoapods
 Then, specify `LeanCloud` in your Podfile:
 
 ```rb
-use_frameworks! # LeanCloud Swift SDK can only be integrated as framework.
+use_frameworks! # LeanCloud Swift SDK can only be integrated as a dynamic framework.
 
-pod 'LeanCloud', :git => 'git@github.com:leancloud/swift-sdk.git', :tag => '0.0.1.beta'
+pod 'LeanCloud'
 ```
 
 Finally, run following command to integrate:
